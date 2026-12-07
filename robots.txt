@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://Kecleon20.io/nuevo-hotel-rio-de-los-pajaros/sitemap.xml
