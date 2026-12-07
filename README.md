@@ -2,6 +2,8 @@
 
 Sitio web estático, moderno y 100% responsivo desarrollado para **Nuevo Hotel Río de los Pájaros** (hotel 3 estrellas ubicado en 25 de Mayo 553 esq. Evita, Colón, Entre Ríos, Argentina).
 
+link: https://kecleon20.github.io/nuevo-hotel-rio-de-los-pajaros/
+
 ## Características principales
 
 - **Consulta directa sin intermediarios:** Barra rápida en el Hero y formulario completo que arman automáticamente el mensaje con fechas, tipo de habitación y cantidad de huéspedes para enviarlo directo al WhatsApp oficial del establecimiento.
